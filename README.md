@@ -1,49 +1,46 @@
 <!--
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║                                                                              ║
-║  ███╗   ███╗ █████╗ ██╗  ██╗███████╗███████╗ ██████╗  ██████╗ ███████╗    ║
-║  ████╗ ████║██╔══██╗██║  ██║██╔════╝██╔════╝██╔═══██╗██╔═══██╗╚══███╔╝    ║
-║  ██╔████╔██║███████║███████║█████╗  █████╗  ██║   ██║██║   ██║  ███╔╝     ║
-║  ██║╚██╔╝██║██╔══██║██╔══██║██╔══╝  ██╔══╝  ██║   ██║██║   ██║ ███╔╝      ║
-║  ██║ ╚═╝ ██║██║  ██║██║  ██║███████╗██║     ╚██████╔╝╚██████╔╝███████╗    ║
-║  ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝      ╚═════╝  ╚═════╝ ╚══════╝    ║
-║                                                                              ║
-║         🚀 AI/ML ENTHUSIAST  •  STUDENT DEVELOPER  •  BUILDER 🚀           ║
-║                                                                              ║
+║  ███╗   ███╗ █████╗ ██╗  ██╗███████╗███████╗ ██████╗  ██████╗ ███████╗       ║
+║  ████╗ ████║██╔══██╗██║  ██║██╔════╝██╔════╝██╔═══██╗██╔═══██╗╚══███╔╝       ║
+║  ██╔████╔██║███████║███████║█████╗  █████╗  ██║   ██║██║   ██║  ███╔╝        ║
+║  ██║╚██╔╝██║██╔══██║██╔══██║██╔══╝  ██╔══╝  ██║   ██║██║   ██║ ███╔╝         ║
+║  ██║ ╚═╝ ██║██║  ██║██║  ██║███████╗██║     ╚██████╔╝╚██████╔╝███████╗       ║
+║  ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝      ╚═════╝  ╚═════╝ ╚══════╝       ║
+║          🚀 AI/ML ENGINEER  •  FULL-STACK BUILDER  •  OPEN SOURCE 🚀         ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9,4F46E5,7C3AED,A78BFA&height=220&section=header&text=Hi%2C%20I'm%20Mahefooz%20👋&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%2FML%20Enthusiast%20%7C%20CS%20Student%20%7C%20Open%20Source%20Contributor&descAlignY=62&descSize=18&descColor=c4b5fd" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F0C29,302B63,24243E,00F5D4&height=230&section=header&text=Hi%2C%20I'm%20Mahefooz%20⚡&fontSize=54&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Full-Stack%20Dev%20%7C%20Open%20Source%20Contributor&descAlignY=60&descSize=18&descColor=8be9fd" width="100%"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=AI+%2F+ML+Engineer+in+Making+🤖;Full+Stack+Developer+🌐;Open+Source+Contributor+🔥;Python+%26+Data+Science+Enthusiast+🐍;Building+the+Future+One+Commit+at+a+Time+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=800&lines=AI+%2F+ML+Engineer+in+Making+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%8C%90;Fluent+in+every+major+language+%2A%20wink+%2A;Open+Source+Contributor+%F0%9F%94%A5;Building+the+Future%2C+One+Commit+at+a+Time+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/mahefoozgamer">
-  <img src="https://komarev.com/ghpvc/?username=mahefoozgamer&label=Profile%20Views&color=6D28D9&style=flat-square" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=mahefoozgamer&label=Profile%20Views&color=00F5D4&style=flat-square&labelColor=0d1117" alt="Profile Views"/>
 </a>
 &nbsp;
 <a href="https://github.com/mahefoozgamer?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmahefoozgamer&query=%24.public_repos&suffix=%2B&label=Repositories&style=flat-square&color=A78BFA&labelColor=1a1b26" alt="Repositories"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmahefoozgamer&query=%24.public_repos&suffix=%2B&label=Repositories&style=flat-square&color=8be9fd&labelColor=0d1117" alt="Repositories"/>
 </a>
 &nbsp;
 <a href="https://github.com/mahefoozgamer?tab=followers">
-  <img src="https://img.shields.io/github/followers/mahefoozgamer?label=Followers&style=flat-square&color=4F46E5&labelColor=1a1b26" alt="Followers"/>
+  <img src="https://img.shields.io/github/followers/mahefoozgamer?label=Followers&style=flat-square&color=00F5D4&labelColor=0d1117" alt="Followers"/>
 </a>
 &nbsp;
 <a href="https://github.com/mahefoozgamer">
-  <img src="https://img.shields.io/github/stars/mahefoozgamer?label=Stars&style=flat-square&color=7C3AED&labelColor=1a1b26" alt="Stars"/>
+  <img src="https://img.shields.io/github/stars/mahefoozgamer?label=Stars&style=flat-square&color=8be9fd&labelColor=0d1117" alt="Stars"/>
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/📍-Khammam%2C%20Telangana-6D28D9?style=flat-square" alt="Location"/>
+<img src="https://img.shields.io/badge/📍-Khammam%2C%20Telangana-00F5D4?style=flat-square&labelColor=0d1117" alt="Location"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Status-Open%20To%20Opportunities-22c55e?style=flat-square" alt="Status"/>
+<img src="https://img.shields.io/badge/Status-Open%20To%20Opportunities-22c55e?style=flat-square&labelColor=0d1117" alt="Status"/>
 
 </div>
 
@@ -128,7 +125,7 @@ philosophy  : "Start small. Think big. Ship daily."
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=mahefoozgamer&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" width="100%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=mahefoozgamer&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" width="100%"/>
 </a>
 
 </div>
@@ -140,97 +137,73 @@ philosophy  : "Start small. Think big. Ship daily."
 <div align="center">
 
 <a href="https://github.com/mahefoozgamer">
-  <img height="195em" src="https://github-readme-stats.vercel.app/api?username=mahefoozgamer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=7C3AED&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="195em" src="https://github-readme-stats.vercel.app/api?username=mahefoozgamer&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00F5D4&icon_color=8be9fd&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
 </a>
 &nbsp;
 <a href="https://github.com/mahefoozgamer">
-  <img height="195em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahefoozgamer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9&langs_count=6" alt="Top Languages"/>
+  <img height="195em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahefoozgamer&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00F5D4&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/mahefoozgamer">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahefoozgamer&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=c9d1d9&dates=6b7280" width="65%" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahefoozgamer&theme=dark&hide_border=true&background=0d1117&ring=00F5D4&fire=8be9fd&currStreakLabel=00F5D4&sideLabels=c9d1d9&dates=6b7280" width="65%" alt="GitHub Streak"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/mahefoozgamer">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahefoozgamer&bg_color=0d1117&color=A78BFA&line=7C3AED&point=c9d1d9&area=true&area_color=4F46E5&hide_border=true&custom_title=📈 Contribution Activity" width="95%" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahefoozgamer&bg_color=0d1117&color=00F5D4&line=8be9fd&point=ffffff&area=true&area_color=0F0C29&hide_border=true&custom_title=📈 Contribution Activity" width="95%" alt="Activity Graph"/>
 </a>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahefoozgamer&theme=tokyonight" width="95%" alt="Profile Details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahefoozgamer&theme=github_dark" width="95%" alt="Profile Details"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake — Neon Edition
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake.svg"/>
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake.svg" width="100%"/>
+  <img alt="Neon snake animation eating contribution graph" src="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </picture>
 
-<sub>🐍 Watch the snake eat my contributions!</sub>
+<sub>⚡ Neon snake devouring every green square, one commit at a time ⚡</sub>
 
 </div>
+
+> 🔧 Setup: this uses a custom Actions workflow (`snake.yml` — shared separately) with a black→cyan→neon-green gradient instead of the default GitHub green, plus a dark-mode-only variant so it always pops against your profile theme.
 
 ---
 
 ## ⚡ Tech Stack
 
+> ✅ Bhai-confirmed only — no guesswork, straight from the horse's mouth.
+
 <div align="center">
 
 #### 💻 Languages
-<p>
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript"/></a>
-<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++"/></a>
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C"/></a>
-<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash"/></a>
-</p>
+| ✅ Python | ✅ C |
+|:--:|:--:|
 
-#### 🤖 AI & Machine Learning
-<p>
-<a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch"/></a>
-<a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow"/></a>
-<a href="https://opencv.org/"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV"/></a>
-<a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn"/></a>
-</p>
+#### 🌐 Frameworks
+| ✅ Node.js | ✅ FastAPI |
+|:--:|:--:|
 
-#### 🌐 Web Development
-<p>
-<a href="https://reactjs.org/"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React"/></a>
-<a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js"/></a>
-<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js"/></a>
-<a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Flask"/></a>
-<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3"/></a>
-</p>
+#### 🗄️ Databases & Tools
+| ✅ MySQL | ✅ Firebase | ✅ Git / GitHub |
+|:--:|:--:|:--:|
 
-#### 🗄️ Databases
-<p>
-<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB"/></a>
-<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL"/></a>
-<a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase"/></a>
-<a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite"/></a>
-</p>
+<br/>
 
-#### 🔧 Tools & Platforms
 <p>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git"/></a>
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/></a>
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux"/></a>
-<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code"/></a>
-<a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel"/></a>
-<a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma"/></a>
+<img src="https://skillicons.dev/icons?i=python,c,nodejs,fastapi,mysql,firebase,git,github&theme=dark&perline=8" alt="Skill Icons"/>
 </p>
 
 </div>
@@ -269,7 +242,7 @@ A personal portfolio website built to showcase projects, skills, and developer j
 | **Domain** | mahefooz.is-a.dev |
 | **Features** | Responsive design · Project showcase · Contact section |
 | **Impact** | Personal brand & online developer presence established |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/mahefoozgamer/mahefoozgamer.github.io) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-00F5D4?style=flat-square&logo=github&logoColor=black)](https://github.com/mahefoozgamer/mahefoozgamer.github.io) |
 
 My foundation project — built from scratch and continuously upgraded as I learn new technologies.
 
@@ -289,7 +262,7 @@ Registered a custom `.is-a.dev` developer subdomain by submitting a pull request
 | **Domain** | mahefooz.is-a.dev |
 | **Type** | First Open Source Pull Request ✅ |
 | **Impact** | Custom professional dev identity established |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20PR-4F46E5?style=flat-square&logo=github&logoColor=white)](https://github.com/is-a-dev/register) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20PR-8be9fd?style=flat-square&logo=github&logoColor=black)](https://github.com/is-a-dev/register) |
 
 Proud first open source milestone — every contribution counts, no matter how small.
 
@@ -349,19 +322,19 @@ current_focus:
 <div align="center">
 
 <a href="https://github.com/mahefoozgamer" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="https://linkedin.com/in/mahefoozgamer" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/>
 </a>
 &nbsp;
 <a href="mailto:mahefoozgamer@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26" alt="Email"/>
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/>
 </a>
 &nbsp;
 <a href="https://mahefooz.is-a.dev" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b26" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1117" alt="Portfolio"/>
 </a>
 
 </div>
@@ -373,7 +346,7 @@ current_focus:
 <div align="center">
 
 <a href="https://github.com/mahefoozgamer">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" width="60%"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" width="60%"/>
 </a>
 
 </div>
@@ -386,6 +359,6 @@ current_focus:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9,4F46E5,7C3AED,A78BFA&height=120&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F0C29,302B63,24243E,00F5D4&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
