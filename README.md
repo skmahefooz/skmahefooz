@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/skmahefooz/skmahefooz.github.io/main/dp.png" alt="Sk Mahefooz" width="140" />
-
-# Sk Mahefooz
-
-**Student Developer · Browser Games & Web Applications · AI/ML Learner**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Sk%20Mahefooz&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Student%20Developer%20%C2%B7%20Browser%20Games%20%26%20Web%20Applications%20%C2%B7%20AI%2FML%20Learner&descSize=16&descAlignY=68" alt="Sk Mahefooz" width="100%" />
 
 Hyderabad, Telangana, India
 
@@ -22,7 +18,7 @@ I'm Sk Mahefooz, a Computer Science student and developer based in Hyderabad. I 
 
 - **Currently building:** CountryWar.io and my personal portfolio
 - **Currently learning:** Machine Learning, Deep Learning, and LLM applications
-- **Open to:** Internships, open-source collaboration, hackathons, and AI/ML or web projects
+- **Open to:** Internships, open-source collaboration, hackathons, and AI/ML and web projects
 
 ## Featured Projects
 
