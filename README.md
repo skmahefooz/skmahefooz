@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Sk%20Mahefooz&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Student%20Developer%20%C2%B7%20Browser%20Games%20%26%20Web%20Applications%20%C2%B7%20AI%2FML%20Learner&descSize=16&descAlignY=68" alt="Sk Mahefooz" width="100%" />
+<img src="banner.png" alt="Sk Mahefooz" width="100%" />
 
 Hyderabad, Telangana, India
 
