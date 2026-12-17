@@ -22,7 +22,7 @@ I'm Sk Mahefooz, a Computer Science student and developer based in Hyderabad. I 
 
 - **Currently building:** CountryWar.io and my personal portfolio
 - **Currently learning:** Machine Learning, Deep Learning, and LLM applications
-- **Open to:** Internships, open-source collaboration, hackathons, and AI/ML or full-stack projects
+- **Open to:** Internships, open-source collaboration, hackathons, and AI/ML or web projects
 
 ## Featured Projects
 
