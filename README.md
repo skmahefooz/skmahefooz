@@ -1,6 +1,6 @@
 <div align="center">
 
-![SK MAHEFOOZ animated space technology banner](https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:123B6D,100:00B4D8&height=220&section=header&text=SK%20MAHEFOOZ&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20Developer%20%7C%20Browser%20Games%20and%20Web%20Apps&descAlignY=58&descSize=18)
+![SK Mahefooz space banner](assets/space-banner.svg)
 
 ![Typing animation: Building CountryWar.io; AI/ML Student Developer; Browser Games and Web Apps; Learning in public](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=00B4D8&center=true&vCenter=true&width=760&lines=Building+CountryWar.io;AI%2FML+Student+Developer;Browser+Games+%26+Web+Apps;Learning+in+public)
 
@@ -14,7 +14,7 @@ Hyderabad, Telangana, India
 
 ---
 
-## About Me
+## About Me 🚀
 
 I'm Sk Mahefooz, a Computer Science student and developer based in Hyderabad. I build real-time browser games and web applications, and I'm learning AI/ML — from machine learning fundamentals to LLM applications. I like shipping real projects, learning in public, and improving them one commit at a time.
 
@@ -22,7 +22,7 @@ I'm Sk Mahefooz, a Computer Science student and developer based in Hyderabad. I 
 - **Currently learning:** Machine Learning, Deep Learning, and LLM applications
 - **Open to:** Internships, open-source collaboration, hackathons, and AI/ML and web projects
 
-## Featured Projects
+## Featured Projects 🌌
 
 ### [CountryWar.io](https://github.com/skmahefooz/countrywar)
 A real-time multiplayer territory game in the browser. Conquer the world solo against bots or in private rooms with up to 20 players — no install needed.
@@ -40,7 +40,7 @@ A camera-alert system with a FastAPI backend for cameras, contacts, and alerts, 
 Registered my custom developer domain through an open-source pull request to the is-a-dev register — my first open-source contribution.
 `JSON` `DNS` `GitHub Actions`
 
-## Tech Stack
+## Tech Stack 🛰️
 
 **Languages:** Python · C · JavaScript · HTML · CSS
 **Frameworks & Tools:** Node.js · FastAPI · Git · GitHub
@@ -50,7 +50,7 @@ Registered my custom developer domain through an open-source pull request to the
 <img src="https://skillicons.dev/icons?i=python,c,js,html,css,nodejs,fastapi,mysql,firebase,git,github&theme=dark&perline=11" alt="Tech stack" />
 </p>
 
-## GitHub Stats
+## GitHub Stats 📊
 
 <div align="center">
 
@@ -66,3 +66,6 @@ Registered my custom developer domain through an open-source pull request to the
 *Start small. Think big. Ship daily.*
 
 </div>
+
+
+![Animated wave divider](https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:123B6D,100:0B1026&height=120&section=footer&animation=fadeIn)
