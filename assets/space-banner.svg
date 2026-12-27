@@ -1,8 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030712"/><stop offset=".55" stop-color="#0B1E4B"/><stop offset="1" stop-color="#063B4D"/></linearGradient><linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBBF24"/></linearGradient><radialGradient id="pl"><stop offset="0" stop-color="#A5F3FC"/><stop offset=".55" stop-color="#0284C7"/><stop offset="1" stop-color="#172554"/></radialGradient></defs>
-<rect width="1200" height="340" fill="url(#bg)"/>
-<g fill="#fff"><circle cx="80" cy="50" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle><circle cx="210" cy="110" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="390" cy="45" r="2"><animate attributeName="opacity" values="1;.1;1" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="760" cy="70" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="980" cy="45" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="1100" cy="140" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="540" cy="290" r="2"><animate attributeName="opacity" values="1;.3;1" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="90" cy="270" r="2.5"><animate attributeName="opacity" values=".4;1;.4" dur="2.1s" repeatCount="indefinite"/></circle></g>
-<g><circle cx="1050" cy="235" r="62" fill="url(#pl)"/><ellipse cx="1050" cy="235" rx="105" ry="24" fill="none" stroke="#FBBF24" stroke-width="7" opacity=".85" transform="rotate(-14 1050 235)"><animateTransform attributeName="transform" type="rotate" from="-18 1050 235" to="-10 1050 235" dur="4s" repeatCount="indefinite" additive="sum"/></ellipse><circle cx="150" cy="225" r="38" fill="#F59E0B"><animate attributeName="cy" values="225;205;225" dur="5s" repeatCount="indefinite"/></circle><ellipse cx="150" cy="225" rx="68" ry="15" fill="none" stroke="#7DD3FC" stroke-width="5" transform="rotate(-16 150 225)"/></g>
-<g font-family="Verdana,Arial,sans-serif" text-anchor="middle"><text x="600" y="145" font-size="72" font-weight="900" letter-spacing="6" fill="url(#tx)">SK MAHEFOOZ<animate attributeName="opacity" values=".75;1;.75" dur="3s" repeatCount="indefinite"/></text><text x="600" y="205" font-size="27" font-weight="700" letter-spacing="3" fill="#BAE6FD">AI/ML STUDENT DEVELOPER</text><text x="600" y="250" font-size="22" fill="#FDE68A">🚀 Browser Games • Web Apps • Building in Public 🌌</text></g>
-<path d="M0 315 Q300 275 600 315 T1200 315 V340 H0Z" fill="#00B4D8" opacity=".35"><animate attributeName="d" values="M0 315 Q300 275 600 315 T1200 315 V340 H0Z;M0 300 Q300 340 600 300 T1200 300 V340 H0Z;M0 315 Q300 275 600 315 T1200 315 V340 H0Z" dur="6s" repeatCount="indefinite"/></path>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SK MAHEFOOZ, AI/ML Student Developer">
+<style>
+.tw{animation:tw 3s ease-in-out infinite}.tw2{animation:tw 4.5s ease-in-out -2s infinite}
+.fl{animation:fl 8s ease-in-out infinite}.fl2{animation:fl 11s ease-in-out -4s infinite}
+.neb{animation:tw 12s ease-in-out infinite}.pulse{animation:tw 1.6s ease-in-out infinite}
+.sh{stroke-dasharray:90 1400;stroke-dashoffset:90;animation:sh 7s linear infinite}
+.scan{animation:scan 5s linear infinite}.dash{stroke-dasharray:60 300;animation:dash 6s linear infinite}
+.mono{font-family:'Orbitron','Share Tech Mono',Consolas,Menlo,monospace}
+@keyframes tw{50%{opacity:.25}}
+@keyframes fl{50%{transform:translateY(-9px)}}
+@keyframes sh{45%,100%{stroke-dashoffset:-700}}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(250px)}}
+@keyframes dash{to{stroke-dashoffset:-360}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#01040c"/><stop offset=".55" stop-color="#07152c"/><stop offset="1" stop-color="#020814"/></linearGradient>
+<radialGradient id="nc"><stop stop-color="#12b8d6" stop-opacity=".5"/><stop offset="1" stop-color="#12b8d6" stop-opacity="0"/></radialGradient>
+<radialGradient id="na"><stop stop-color="#ff9d00" stop-opacity=".34"/><stop offset="1" stop-color="#ff9d00" stop-opacity="0"/></radialGradient>
+<radialGradient id="gas" cx=".68" cy=".3" r=".8"><stop stop-color="#fff0c2"/><stop offset=".25" stop-color="#ffb52e"/><stop offset=".6" stop-color="#a9540c"/><stop offset="1" stop-color="#1c0c08"/></radialGradient>
+<radialGradient id="ice" cx=".3" cy=".25" r=".85"><stop stop-color="#d5fbff"/><stop offset=".22" stop-color="#2fd3ea"/><stop offset=".55" stop-color="#0b5f86"/><stop offset="1" stop-color="#020b1c"/></radialGradient>
+<radialGradient id="shade" cx=".66" cy=".32" r=".75"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000208" stop-opacity=".9"/></radialGradient>
+<radialGradient id="shade2" cx=".32" cy=".28" r=".75"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000208" stop-opacity=".88"/></radialGradient>
+<radialGradient id="atmA"><stop offset=".72" stop-color="#ffb000" stop-opacity=".55"/><stop offset="1" stop-color="#ffb000" stop-opacity="0"/></radialGradient>
+<radialGradient id="atmC"><stop offset=".76" stop-color="#22d3ee" stop-opacity=".6"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7a4a18"/><stop offset=".35" stop-color="#ffd98a"/><stop offset=".65" stop-color="#c77b1c"/><stop offset="1" stop-color="#ffe7b0"/></linearGradient>
+<linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="60"><stop stop-color="#fff"/><stop offset=".48" stop-color="#8ff3ff"/><stop offset=".52" stop-color="#22d3ee"/><stop offset="1" stop-color="#ffc247"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bff6ff" stop-opacity=".16"/><stop offset=".4" stop-color="#0d2a4a" stop-opacity=".42"/><stop offset="1" stop-color="#04101f" stop-opacity=".66"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ef0ff"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".15"/><stop offset="1" stop-color="#ffb000"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".18"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".5"/></linearGradient>
+<filter id="cloud" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .011" numOctaves="5" seed="8"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .65  0 0 0 0 .85  2.2 0 0 0 -1"/></filter>
+<filter id="tex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .09" numOctaves="4" seed="3"/><feColorMatrix values="0 0 0 0 .2  0 0 0 0 .07  0 0 0 0 0  2.4 0 0 0 -.9"/></filter>
+<filter id="land" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".02 .035" numOctaves="5" seed="11"/><feColorMatrix values="0 0 0 0 .8  0 0 0 0 1  0 0 0 0 1  3 0 0 0 -1.4"/></filter>
+<filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+<clipPath id="c1"><circle r="82"/></clipPath>
+<clipPath id="c2"><circle r="128"/></clipPath>
+<clipPath id="front"><rect x="-190" y="0" width="380" height="90"/></clipPath>
+<g id="rg" fill="none" stroke="url(#ring)"><ellipse rx="142" ry="34" stroke-width="13" opacity=".85"/><ellipse rx="124" ry="29" stroke-width="8" opacity=".55"/><ellipse rx="158" ry="39" stroke-width="3" opacity=".7"/></g>
+<pattern id="st" width="197" height="163" patternUnits="userSpaceOnUse" fill="#cfefff"><circle cx="12" cy="20" r=".8"/><circle cx="77" cy="51" r="1.1" opacity=".7"/><circle cx="140" cy="14" r=".6"/><circle cx="181" cy="92" r=".9" opacity=".6"/><circle cx="35" cy="118" r=".6"/><circle cx="108" cy="139" r=".9" opacity=".8"/><circle cx="162" cy="151" r=".5"/><circle cx="96" cy="88" r=".5"/></pattern>
+<g id="name" fill="none">
+<path d="M36 6L30 0H8L0 8V22L8 30H28L36 38V52L28 60H6L0 54"/>
+<path transform="translate(50)" d="M0 0V60M36 0L4 32M14 23L36 60"/>
+<path transform="translate(122)" d="M0 60V0L18 24L36 0V60"/>
+<path transform="translate(172)" d="M0 60V14L12 0H24L36 14V60M0 36H36"/>
+<path transform="translate(222)" d="M0 0V60M36 0V60M0 30H36"/>
+<path transform="translate(272)" d="M36 0H0V60H36M0 30H28"/>
+<path transform="translate(322)" d="M36 0H0V60M0 30H28"/>
+<path transform="translate(372)" d="M10 0H26L36 10V50L26 60H10L0 50V10Z"/>
+<path transform="translate(422)" d="M10 0H26L36 10V50L26 60H10L0 50V10Z"/>
+<path transform="translate(472)" d="M0 0H36L0 60H36"/>
+</g>
+</defs>
+<rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="18" filter="url(#cloud)" opacity=".3"/>
+<g class="neb"><ellipse cx="870" cy="110" rx="360" ry="190" fill="url(#nc)"/><ellipse cx="250" cy="330" rx="380" ry="180" fill="url(#na)"/></g>
+<rect width="1200" height="420" fill="url(#st)" opacity=".75"/>
+<g fill="#fff">
+<g class="tw"><circle cx="70" cy="48" r="1.8"/><circle cx="420" cy="38" r="1.5"/><circle cx="760" cy="62" r="2"/><circle cx="1150" cy="90" r="1.6"/><circle cx="300" cy="370" r="1.4"/></g>
+<g class="tw2"><circle cx="230" cy="62" r="1.5"/><circle cx="610" cy="30" r="1.8"/><circle cx="945" cy="190" r="1.7"/><circle cx="880" cy="368" r="1.4"/><circle cx="45" cy="340" r="2"/></g>
+<path class="tw" d="M970 42l2 9 9 2-9 2-2 9-2-9-9-2 9-2z"/><path class="tw2" d="M262 108l1.5 7 7 1.5-7 1.5-1.5 7-1.5-7-7-1.5 7-1.5z"/>
+</g>
+<g stroke="#bff6ff" stroke-width="2" stroke-linecap="round" fill="none"><path class="sh" d="M330 10L660 118"/><path class="sh" style="animation-delay:-3.5s" d="M820 8L1120 120"/></g>
+<g stroke="url(#fade)" fill="none">
+<path d="M600 300L-300 420M600 300L0 420M600 300L260 420M600 300L450 420M600 300V420M600 300L750 420M600 300L940 420M600 300L1200 420M600 300L1500 420"/>
+<g stroke="#22d3ee" stroke-opacity=".3">
+<path><animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M0 344H1200M0 364H1200M0 392H1200;M0 364H1200M0 392H1200M0 430H1200"/></path>
+</g></g>
+<g transform="translate(150 196)"><g class="fl">
+<circle r="112" fill="url(#atmA)"/>
+<g transform="rotate(-17)"><use href="#rg"/></g>
+<circle r="82" fill="url(#gas)"/>
+<g clip-path="url(#c1)">
+<g transform="rotate(-14)">
+<rect x="-90" y="-90" width="180" height="180" filter="url(#tex)" opacity=".75"/>
+<g fill="none"><path d="M-95-38Q0-12 95-38" stroke="#ffe2a3" stroke-width="9" opacity=".35"/><path d="M-95-8Q0 22 95-8" stroke="#6e2c06" stroke-width="13" opacity=".4"/><path d="M-95 27Q0 58 95 27" stroke="#ffd27a" stroke-width="6" opacity=".3"/></g>
+<ellipse cx="24" cy="24" rx="17" ry="8" fill="#ffdca0" opacity=".45"/></g>
+<circle r="82" fill="url(#shade)"/>
+<path transform="rotate(-17)" d="M-100 4Q0 62 100 4" fill="none" stroke="#120703" stroke-width="12" opacity=".5"/>
+</g>
+<g transform="rotate(-17)"><g clip-path="url(#front)"><use href="#rg"/></g></g>
+</g></g>
+<g transform="translate(1085 305)"><g class="fl2">
+<circle r="166" fill="url(#atmC)"/>
+<path d="M-175 0A175 48 0 0 1 175 0" transform="rotate(-24)" fill="none" stroke="#ffb000" stroke-width="1.5" opacity=".5"/>
+<circle r="128" fill="url(#ice)"/>
+<g clip-path="url(#c2)">
+<rect x="-130" y="-130" width="260" height="260" filter="url(#land)" opacity=".5"/>
+<circle r="128" fill="url(#shade2)"/>
+</g>
+<path d="M-126 18A128 128 0 0 1 20-126" fill="none" stroke="#a5f7ff" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+<path d="M-175 0A175 48 0 0 0 175 0" transform="rotate(-24)" fill="none" stroke="#ffb000" stroke-width="2.5" opacity=".85"/>
+</g></g>
+<g>
+<circle r="13" fill="url(#ice)"/><circle r="13" fill="url(#shade2)"/>
+<animateMotion dur="18s" repeatCount="indefinite" path="M985 92a62 24 0 1 0 124 0a62 24 0 1 0 -124 0"/>
+</g>
+<path d="M302 82H874L920 128V314L896 338H326L280 292V104Z" fill="#000" opacity=".4" transform="translate(8 12)"/>
+<path d="M302 82H874L920 128V314L896 338H326L280 292V104Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+<path d="M303 83H873L896 106Q600 150 281 190V105Z" fill="#fff" opacity=".045"/>
+<svg x="282" y="84" width="636" height="252" viewBox="282 84 636 252"><g class="scan"><rect x="282" y="44" width="636" height="40" fill="url(#beam)"/><path d="M282 84H918" stroke="#7ef0ff" opacity=".35"/></g></svg>
+<g fill="none" stroke-width="3"><path stroke="#22d3ee" d="M270 126V72H330"/><path stroke="#ffb000" d="M930 294V348H870"/></g>
+<path class="dash" d="M302 82H874L920 128V314L896 338H326L280 292V104Z" fill="none" stroke="#e8fdff" stroke-width="2"/>
+<g class="mono" font-size="11" letter-spacing="3" fill="#7ef0ff">
+<circle class="pulse" cx="318" cy="108" r="4" fill="#ffb000"/>
+<text x="330" y="112">SYSTEM ONLINE</text>
+<text x="872" y="112" text-anchor="end" fill="#ffc247">HYDERABAD // IN</text>
+</g>
+<g transform="translate(320.6 150) scale(1.1)" stroke-linecap="square" stroke-linejoin="miter">
+<use href="#name" stroke="#22d3ee" stroke-width="12" opacity=".55" filter="url(#glow)"/>
+<g stroke="#073247" stroke-width="9"><use href="#name" x="6" y="7"/><use href="#name" x="4.5" y="5.2"/></g>
+<g stroke="#0e6f8c" stroke-width="9"><use href="#name" x="3" y="3.5"/><use href="#name" x="1.5" y="1.8"/></g>
+<use href="#name" stroke="url(#face)" stroke-width="8"/>
+</g>
+<path d="M340 248H860" stroke="url(#edge)" stroke-width="1.5"/>
+<text class="mono" x="600" y="280" text-anchor="middle" font-size="22" font-weight="700" fill="#eafcff" textLength="480" lengthAdjust="spacingAndGlyphs" letter-spacing="3">AI/ML STUDENT DEVELOPER</text>
+<text class="mono" x="600" y="312" text-anchor="middle" font-size="12" fill="#ffc247" textLength="400" lengthAdjust="spacing">B.TECH CSE (AI &amp; ML)  •  GRIET</text>
 </svg>
