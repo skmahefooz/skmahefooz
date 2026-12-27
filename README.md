@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="banner.png" alt="Sk Mahefooz" width="100%" />
+![SK MAHEFOOZ animated space technology banner](https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:123B6D,100:00B4D8&height=220&section=header&text=SK%20MAHEFOOZ&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20Developer%20%7C%20Browser%20Games%20and%20Web%20Apps&descAlignY=58&descSize=18)
+
+![Typing animation: Building CountryWar.io; AI/ML Student Developer; Browser Games and Web Apps; Learning in public](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=00B4D8&center=true&vCenter=true&width=760&lines=Building+CountryWar.io;AI%2FML+Student+Developer;Browser+Games+%26+Web+Apps;Learning+in+public)
 
 Hyderabad, Telangana, India
 
