@@ -1,71 +1,137 @@
 <div align="center">
 
-![SK Mahefooz space banner](assets/space-banner.svg)
+<img src="assets/space-banner.svg" width="100%" alt="Sk Mahefooz, AI/ML Student Developer" />
 
-![Typing animation: Building CountryWar.io; AI/ML Student Developer; Browser Games and Web Apps; Learning in public](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=00B4D8&center=true&vCenter=true&width=760&lines=Building+CountryWar.io;AI%2FML+Student+Developer;Browser+Games+%26+Web+Apps;Learning+in+public)
+<a href="https://mahefooz.is-a.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=60&lines=SK+MAHEFOOZ;AI%2FML+Student+Developer;B.Tech+CSE+(AI+%26+ML)+%40+GRIET;Browser+Games+%2B+Web+Apps;Hyderabad+%E2%86%92+Deep+Space+%F0%9F%9A%80" alt="Animated intro" />
+</a>
 
-Hyderabad, Telangana, India
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mahefooz.is--a.dev-0d1117?style=flat-square)](https://mahefooz.is-a.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sk--mahefooz-0d1117?style=flat-square&logo=linkedin)](https://linkedin.com/in/sk-mahefooz)
-[![Email](https://img.shields.io/badge/Email-mahefoozgamer%40gmail.com-0d1117?style=flat-square&logo=gmail)](mailto:mahefoozgamer@gmail.com)
+<img src="https://img.shields.io/badge/🎓_GRIET-Class_of_'29-FFB000?style=for-the-badge&labelColor=0B1F3A" alt="GRIET Class of 2029" />
+<img src="https://img.shields.io/badge/📍_Base-Hyderabad-22D3EE?style=for-the-badge&labelColor=0B1F3A" alt="Hyderabad" />
+<img src="https://img.shields.io/badge/🛰️_Status-Building-FFB000?style=for-the-badge&labelColor=0B1F3A" alt="Status: Building" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:22D3EE,100:FFB000&height=90&section=header" width="100%" alt="" />
 
-## About Me 🚀
+## 👋 Mission Briefing
 
-I'm Sk Mahefooz, a Computer Science student and developer based in Hyderabad. I build real-time browser games and web applications, and I'm learning AI/ML — from machine learning fundamentals to LLM applications. I like shipping real projects, learning in public, and improving them one commit at a time.
+🛸
 
-- **Currently building:** CountryWar.io and my personal portfolio
-- **Currently learning:** Machine Learning, Deep Learning, and LLM applications
-- **Open to:** Internships, open-source collaboration, hackathons, and AI/ML and web projects
+```bash
+mahefooz@orbit:~$ whoami
+> Sk Mahefooz // AI/ML student developer
 
-## Featured Projects 🌌
+mahefooz@orbit:~$ cat mission.txt
+> 🎓 B.Tech CSE (AI & ML), GRIET Hyderabad
+> 🎮 Building real-time browser games
+> 🌐 Shipping web applications
+> 🤖 Studying AI and Machine Learning
+> 🤝 Open to collaboration and feedback
+```
 
-### [CountryWar.io](https://github.com/skmahefooz/countrywar)
-A real-time multiplayer territory game in the browser. Conquer the world solo against bots or in private rooms with up to 20 players — no install needed.
-`HTML` `CSS` `JavaScript` `Canvas` · [Play it live](https://skmahefooz.github.io/countrywar/)
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=3500&pause=600&color=FFB000&center=true&vCenter=true&width=600&lines=%E2%9C%A6+-+-+-+-+-+-+-+-+%F0%9F%9A%80+-+-+-+-+-+-+-+-+%E2%9C%A6;%E2%9C%A7+.+.+.+.+.+.+.+.+%F0%9F%9B%B8+.+.+.+.+.+.+.+.+%E2%9C%A7" alt="" />
+</div>
 
-### [Personal Portfolio](https://github.com/skmahefooz/skmahefooz.github.io)
-My portfolio website showcasing projects, skills, and live GitHub stats, hosted on GitHub Pages with a custom domain.
-`HTML` `CSS` `JavaScript` · [mahefooz.is-a.dev](https://mahefooz.is-a.dev)
-
-### [Ignite Vision](https://github.com/skmahefooz/ignite-vision)
-A camera-alert system with a FastAPI backend for cameras, contacts, and alerts, with email/SMS/voice-call notifications and a single-page dashboard.
-`Python` `FastAPI` `HTML`
-
-### [mahefooz.is-a.dev](https://github.com/is-a-dev/register)
-Registered my custom developer domain through an open-source pull request to the is-a-dev register — my first open-source contribution.
-`JSON` `DNS` `GitHub Actions`
-
-## Tech Stack 🛰️
-
-**Languages:** Python · C · JavaScript · HTML · CSS
-**Frameworks & Tools:** Node.js · FastAPI · Git · GitHub
-**Databases & Services:** MySQL · Firebase
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,js,html,css,nodejs,fastapi,mysql,firebase,git,github&theme=dark&perline=11" alt="Tech stack" />
-</p>
-
-## GitHub Stats 📊
+## 🤖 Tech Arsenal
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=skmahefooz&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skmahefooz&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Top languages" />
+**⚡ Build**
+
+<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,electron&theme=dark" alt="JavaScript, HTML, CSS, Node.js, Electron" />
+
+**🛠️ Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,bash,figma,firefox&theme=dark" alt="Git, GitHub, VS Code, Bash, Figma, Firefox" />
+
+**🧠 Learning**
+
+<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Canvas-0B1F3A?style=for-the-badge&logo=html5&logoColor=22D3EE" alt="Canvas" />
+<img src="https://img.shields.io/badge/WebGL-0B1F3A?style=for-the-badge&logo=webgl&logoColor=22D3EE" alt="WebGL" />
+<img src="https://img.shields.io/badge/AI_%26_ML-0B1F3A?style=for-the-badge&logo=probot&logoColor=FFB000" alt="AI and ML" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB000,50:22D3EE,100:0B1F3A&height=90&section=footer" width="100%" alt="" />
+
+## 🚀 Launched Projects
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+🌍
+
+### 🎮 CountryWar.io
+
+Real-time territory game.<br/>
+Close loops to claim land, and cut rivals who cross your trail.
+
+🤖 Solo vs bots<br/>
+🔑 Private rooms with a 5-character key<br/>
+👥 Up to 20 players
+
+<a href="https://skmahefooz.github.io/countrywar/"><img src="https://img.shields.io/badge/▶_PLAY_NOW-FFB000?style=for-the-badge" alt="Play CountryWar.io" /></a>
+<a href="https://github.com/skmahefooz/countrywar"><img src="https://img.shields.io/badge/SOURCE-0B1F3A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="CountryWar source code" /></a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+✨
+
+### 🌌 Portfolio
+
+My home base in the cosmos.<br/>
+Projects, playable games and toolchain in one place.
+
+🕹️ Play in the browser<br/>
+🧰 See my setup<br/>
+📬 Get in touch
+
+<a href="https://mahefooz.is-a.dev"><img src="https://img.shields.io/badge/🛰️_VISIT_SITE-22D3EE?style=for-the-badge" alt="Visit portfolio" /></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=3500&pause=600&color=22D3EE&center=true&vCenter=true&width=600&lines=%E2%97%8F+-+-+-+SCANNING+THE+GALAXY+-+-+-+%E2%97%8F;%E2%97%8F+-+-+-+SIGNAL+LOCKED+%F0%9F%93%A1+-+-+-+%E2%97%8F" alt="" />
+</div>
+
+## 🔥 Telemetry
 
 <div align="center">
 
-*Start small. Think big. Ship daily.*
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=skmahefooz&theme=nord_dark" width="100%" alt="GitHub profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=skmahefooz&theme=nord_dark" width="49%" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=skmahefooz&theme=nord_dark" width="49%" alt="Most committed languages" />
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:22D3EE,100:FFB000&height=90&section=header" width="100%" alt="" />
 
-![Animated wave divider](https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:123B6D,100:0B1026&height=120&section=footer&animation=fadeIn)
+## 💡 Open a Comms Channel
+
+<div align="center">
+
+<a href="https://mahefooz.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=0B1F3A" alt="Portfolio" /></a>
+<a href="https://github.com/skmahefooz"><img src="https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/skmahefooz"><img src="https://img.shields.io/badge/LinkedIn-0E5A8A?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:mahefoozgamer@gmail.com"><img src="https://img.shields.io/badge/Email-FFB000?style=for-the-badge&logo=gmail&logoColor=0B1F3A" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=1000&color=FFB000&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+orbit+%F0%9F%AA%90;Play+CountryWar.io+and+send+feedback+%F0%9F%8E%AE;Keep+building.+Keep+exploring.+%F0%9F%9A%80" alt="Thanks for visiting" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:22D3EE,100:FFB000&height=120&section=footer" width="100%" alt="" />
